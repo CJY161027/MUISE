@@ -1,0 +1,4 @@
+# 下载重定向 - 确保多个路径都能正确下载
+/download /audio-controller-setup.exe 302
+/setup /audio-controller-setup.exe 302
+/install /audio-controller-setup.exe 302
